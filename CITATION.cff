@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "A Small-Model Approach to Zero-Shot Perturbation Response Prediction"
+type: software
+version: 1.1.1
+license: MIT
+repository-code: "https://github.com/rongo1/small-model-perturbation"
+authors:
+  - family-names: Mukhtarov
+    given-names: Yusif
+  - family-names: Sharipov
+    given-names: Aleksandr
+  - family-names: Molybog
+    given-names: Igor
+preferred-citation:
+  type: conference-paper
+  title: "A Small-Model Approach to Zero-Shot Perturbation Response Prediction"
+  authors:
+    - family-names: Mukhtarov
+      given-names: Yusif
+    - family-names: Sharipov
+      given-names: Aleksandr
+    - family-names: Molybog
+      given-names: Igor
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "The 41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+  year: 2027

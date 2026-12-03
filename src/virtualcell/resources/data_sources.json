@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "estimated_download_bytes": 66092902408,
+  "estimated_working_bytes": 125000000000,
+  "kolf_rows": {
+    "atlas": "KOLF2.1J Perturbation Cell Atlas, site data version 36",
+    "members": ["panel.npy", "genes.npy", "E.npy", "mask.npy"],
+    "content_sha256": "2809fecd8dde6efdee2d14069f62f8a73a305535d9436bee8b30c3cf497d5ab7"
+  },
+  "files": [
+    {
+      "id": "h1_training",
+      "dataset": "Arc Virtual Cell Challenge 2025 H1 hESC",
+      "cell_line": "H1 human embryonic stem cells",
+      "role": "Only fitted response supervision",
+      "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/train/adata_Training.h5ad",
+      "relative_path": "raw/arc/adata_Training.h5ad",
+      "size": 15482497461,
+      "citation_url": "https://github.com/ArcInstitute/arc-virtual-cell-atlas/tree/main/virtual-cell-challenge"
+    },
+    {
+      "id": "h1_validation",
+      "dataset": "Arc Virtual Cell Challenge 2025 validation split",
+      "cell_line": "H1 human embryonic stem cells",
+      "role": "Scoring only",
+      "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/validation/adata_Validation.h5ad",
+      "relative_path": "raw/arc/adata_Validation.h5ad",
+      "size": 6928967541,
+      "citation_url": "https://github.com/ArcInstitute/arc-virtual-cell-atlas/tree/main/virtual-cell-challenge"
+    },
+    {
+      "id": "h1_validation_targets",
+      "dataset": "Arc Virtual Cell Challenge 2025 validation perturbations",
+      "cell_line": "H1 human embryonic stem cells",
+      "role": "Inference identities",
+      "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/validation/pert_counts_Validation.csv",
+      "relative_path": "raw/arc/pert_counts_Validation.csv",
+      "size": 978,
+      "md5": "1b1c8926c60d5be559d9fcb31db7db10",
+      "citation_url": "https://github.com/ArcInstitute/arc-virtual-cell-atlas/tree/main/virtual-cell-challenge"
+    },
+    {
+      "id": "h1_test",
+      "dataset": "Arc Virtual Cell Challenge 2025 held-out test split",
+      "cell_line": "H1 human embryonic stem cells",
+      "role": "Scoring only",
+      "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/test/adata_Test.h5ad",
+      "relative_path": "raw/arc/adata_Test.h5ad",
+      "size": 11950739168,
+      "citation_url": "https://github.com/ArcInstitute/arc-virtual-cell-atlas/tree/main/virtual-cell-challenge"
+    },
+    {
+      "id": "h1_test_targets",
+      "dataset": "Arc Virtual Cell Challenge 2025 test perturbations",
+      "cell_line": "H1 human embryonic stem cells",
+      "role": "Inference identities",
+      "url": "https://storage.googleapis.com/arc-institute-virtual-cell-atlas/virtual-cell-challenge/2025/test/pert_counts_Test.csv",
+      "relative_path": "raw/arc/pert_counts_Test.csv",
+      "size": 1894,
+      "md5": "b8deb97dfc931222a633f4418ae92270",
+      "citation_url": "https://github.com/ArcInstitute/arc-virtual-cell-atlas/tree/main/virtual-cell-challenge"
+    },
+    {
+      "id": "jiang_ifng",
+      "dataset": "Systematic reconstruction of molecular pathway signatures",
+      "cell_line": "Six pooled cell lines; interferon-gamma condition",
+      "role": "External response profile",
+      "url": "https://zenodo.org/records/14518762/files/Seurat_object_IFNG_Perturb_seq.rds?download=1",
+      "relative_path": "raw/jiang/Seurat_object_IFNG_Perturb_seq.rds",
+      "processed_path": "processed/jiang/IFNG_Perturb_seq.h5ad",
+      "size": 2915636149,
+      "md5": "0fef1f14c36906e9c40e4d1c6aae6926",
+      "citation_url": "https://doi.org/10.5281/zenodo.14518762"
+    },
+    {
+      "id": "jiang_ifnb",
+      "dataset": "Systematic reconstruction of molecular pathway signatures",
+      "cell_line": "Six pooled cell lines; interferon-beta condition",
+      "role": "External response profile",
+      "url": "https://zenodo.org/records/14518762/files/Seurat_object_IFNB_Perturb_seq.rds?download=1",
+      "relative_path": "raw/jiang/Seurat_object_IFNB_Perturb_seq.rds",
+      "processed_path": "processed/jiang/IFNB_Perturb_seq.h5ad",
+      "size": 4326548669,
+      "md5": "3eb5e7af1601bf562a5b20dea5de3dc9",
+      "citation_url": "https://doi.org/10.5281/zenodo.14518762"
+    },
+    {
+      "id": "jiang_tnfa",
+      "dataset": "Systematic reconstruction of molecular pathway signatures",
+      "cell_line": "Six pooled cell lines; tumor necrosis factor-alpha condition",
+      "role": "External response profile",
+      "url": "https://zenodo.org/records/14518762/files/Seurat_object_TNFA_Perturb_seq.rds?download=1",
+      "relative_path": "raw/jiang/Seurat_object_TNFA_Perturb_seq.rds",
+      "processed_path": "processed/jiang/TNFA_Perturb_seq.h5ad",
+      "size": 4656209976,
+      "md5": "60ed8bff6c749b1250f8fde9c5435c2e",
+      "citation_url": "https://doi.org/10.5281/zenodo.14518762"
+    },
+    {
+      "id": "jiang_ins",
+      "dataset": "Systematic reconstruction of molecular pathway signatures",
+      "cell_line": "Six pooled cell lines; insulin condition",
+      "role": "External response profile",
+      "url": "https://zenodo.org/records/14518762/files/Seurat_object_INS_Perturb_seq.rds?download=1",
+      "relative_path": "raw/jiang/Seurat_object_INS_Perturb_seq.rds",
+      "processed_path": "processed/jiang/INS_Perturb_seq.h5ad",
+      "size": 5601176410,
+      "md5": "c7b830dfcc020545c3f222cad5b13b34",
+      "citation_url": "https://doi.org/10.5281/zenodo.14518762"
+    },
+    {
+      "id": "jiang_tgfb",
+      "dataset": "Systematic reconstruction of molecular pathway signatures",
+      "cell_line": "Six pooled cell lines; transforming growth factor-beta condition",
+      "role": "External response profile",
+      "url": "https://zenodo.org/records/14518762/files/Seurat_object_TGFB_Perturb_seq.rds?download=1",
+      "relative_path": "raw/jiang/Seurat_object_TGFB_Perturb_seq.rds",
+      "processed_path": "processed/jiang/TGFB_Perturb_seq.h5ad",
+      "size": 2642041433,
+      "md5": "8e9b4d39a95ec5881a30be6a2df541d1",
+      "citation_url": "https://doi.org/10.5281/zenodo.14518762"
+    },
+    {
+      "id": "replogle_k562_gwps",
+      "dataset": "Replogle-Weissman 2022 genome-wide Perturb-seq",
+      "cell_line": "K562",
+      "role": "External response profile",
+      "url": "https://zenodo.org/records/10044268/files/ReplogleWeissman2022_K562_gwps.h5ad?download=1",
+      "relative_path": "raw/replogle/ReplogleWeissman2022_K562_gwps.h5ad",
+      "size": 8805466154,
+      "md5": "13db594f8f1d2ccb88fec44a13e414dc",
+      "citation_url": "https://doi.org/10.5281/zenodo.10044268"
+    },
+    {
+      "id": "replogle_k562_essential",
+      "dataset": "Replogle-Weissman 2022 essential-gene Perturb-seq",
+      "cell_line": "K562",
+      "role": "External response profile",
+      "url": "https://zenodo.org/records/10044268/files/ReplogleWeissman2022_K562_essential.h5ad?download=1",
+      "relative_path": "raw/replogle/ReplogleWeissman2022_K562_essential.h5ad",
+      "size": 1546729675,
+      "md5": "d8cba17576d1a8afc0f7d71b79cad0f7",
+      "citation_url": "https://doi.org/10.5281/zenodo.10044268"
+    },
+    {
+      "id": "replogle_rpe1",
+      "dataset": "Replogle-Weissman 2022 essential-gene Perturb-seq",
+      "cell_line": "RPE1",
+      "role": "External response profile",
+      "url": "https://zenodo.org/records/10044268/files/ReplogleWeissman2022_rpe1.h5ad?download=1",
+      "relative_path": "raw/replogle/ReplogleWeissman2022_rpe1.h5ad",
+      "size": 1236886900,
+      "md5": "cc7f1ec50aeb3a3e1b4a6cfa713d80fa",
+      "citation_url": "https://doi.org/10.5281/zenodo.10044268"
+    }
+  ]
+}

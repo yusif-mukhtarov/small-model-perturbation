@@ -1,0 +1,12 @@
+anndata==0.12.16
+cell-eval==0.7.2
+h5py==3.16.0
+joblib==1.5.3
+numpy==2.4.6
+pandas==2.3.3
+pdex==0.2.2
+polars==1.40.1
+scanpy==1.12.1
+scikit-learn==1.8.0
+scipy==1.17.1
+torch==2.12.0

@@ -1,0 +1,61 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "virtualcell"
+dynamic = ["version"]
+description = "Small perturbation-response model from the AAAI-27 paper 'A Small-Model Approach to Zero-Shot Perturbation Response Prediction'"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Yusif Mukhtarov" },
+  { name = "Aleksandr Sharipov" },
+  { name = "Igor Molybog" },
+]
+requires-python = ">=3.12,<3.13"
+keywords = ["perturbation", "single-cell", "Perturb-seq", "virtual cell", "gene expression"]
+classifiers = [
+  "Programming Language :: Python :: 3.12",
+  "Operating System :: POSIX :: Linux",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+# Exact versions of the reported runs. See docs/ENVIRONMENT.md.
+dependencies = [
+  "anndata==0.12.16",
+  "cell-eval==0.7.2",
+  "h5py==3.16.0",
+  "joblib==1.5.3",
+  "numpy==2.4.6",
+  "pandas==2.3.3",
+  "pdex==0.2.2",
+  "polars==1.40.1",
+  "scanpy==1.12.1",
+  "scikit-learn==1.8.0",
+  "scipy==1.17.1",
+  "torch==2.12.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.urls]
+Repository = "https://github.com/rongo1/small-model-perturbation"
+
+[project.scripts]
+virtualcell = "virtualcell.cli:main"
+
+[tool.hatch.version]
+path = "src/virtualcell/version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/virtualcell"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

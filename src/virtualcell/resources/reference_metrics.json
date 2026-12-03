@@ -1,0 +1,27 @@
+{
+  "description": "Seed-0 results reported in the paper (original run on an NVIDIA A10 GPU).",
+  "response_seed": 0,
+  "absolute_tolerance": 0.02,
+  "tolerance_note": "A rebuild from public data on an ARM CPU differed from these values by at most 0.014 (test DEG Spearman). Neural-network training is not bit-identical across hardware.",
+  "test_average_rank": 8.43,
+  "validation": {
+    "overlap_at_N": 0.239356,
+    "discrimination_score_l1": 0.7556,
+    "mae": 0.077426556,
+    "de_spearman_sig": 0.661000264,
+    "de_spearman_lfc_sig": 0.461600516,
+    "pr_auc": 0.265234006,
+    "pearson_delta": 0.282461,
+    "vcc": 0.215429
+  },
+  "test": {
+    "overlap_at_N": 0.229518581,
+    "discrimination_score_l1": 0.7522,
+    "mae": 0.081426509,
+    "de_spearman_sig": 0.610952928,
+    "de_spearman_lfc_sig": 0.444552393,
+    "pr_auc": 0.246452416,
+    "pearson_delta": 0.25563172,
+    "vcc": 0.209429139
+  }
+}

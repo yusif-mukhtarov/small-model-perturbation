@@ -1,0 +1,12 @@
+{
+  "description": "Subset of the organizer-provided ESM2 perturbation feature dictionary",
+  "source_filename": "ESM2_pert_features.pt",
+  "source_sha256": "a210e1cc7901513999b2bca3836ba9e2f203cd008be4e9a9d6412a2267de9748",
+  "subset_filename": "esm2_vcc300.pt",
+  "subset_sha256": "ed9a69acab0cadc3db5bb0f08e6ba1d83be79183e762b19cb2b87eae11f3d9f9",
+  "targets": 300,
+  "dimensions": 5120,
+  "missing_source_vectors_zero_filled": [
+    "TAZ"
+  ]
+}

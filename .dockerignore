@@ -1,0 +1,13 @@
+# Keep the build context small: data and runs can exceed 100 GB.
+datasets/
+runs/
+.git/
+.github/
+**/__pycache__/
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
