@@ -4,7 +4,7 @@ title: "A Small-Model Approach to Zero-Shot Perturbation Response Prediction"
 type: software
 version: 1.1.1
 license: MIT
-repository-code: "https://github.com/rongo1/small-model-perturbation"
+repository-code: "https://github.com/yusif-mukhtarov/small-model-perturbation"
 authors:
   - family-names: Mukhtarov
     given-names: Yusif

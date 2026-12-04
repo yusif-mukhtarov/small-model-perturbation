@@ -78,7 +78,7 @@ rewrites a converted Jiang file, a second copy of that file is on disk, up to
 16 GB more.
 
 ```bash
-git clone https://github.com/rongo1/small-model-perturbation.git
+git clone https://github.com/yusif-mukhtarov/small-model-perturbation.git
 cd small-model-perturbation
 python3.12 -m venv .venv
 source .venv/bin/activate

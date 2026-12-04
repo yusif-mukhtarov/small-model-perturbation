@@ -42,7 +42,7 @@ dependencies = [
 test = ["pytest>=8"]
 
 [project.urls]
-Repository = "https://github.com/rongo1/small-model-perturbation"
+Repository = "https://github.com/yusif-mukhtarov/small-model-perturbation"
 
 [project.scripts]
 virtualcell = "virtualcell.cli:main"
